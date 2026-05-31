@@ -1,19 +1,22 @@
-const value = prompt("Введіть число:");
+const number = prompt("Введіть число від 1 до 4:");
 
-console.log(`Ви ввели число: ${value}`);
+let result;
 
-const number = Number(value);
-
-if (number > 0) {
-  alert("Число додатнє");
-  console.log("Число додатнє");
-} else if (number < 0) {
-  alert("Число від’ємне");
-  console.log("Число від’ємне");
-} else if (number === 0) {
-  alert("Число дорівнює нулю");
-  console.log("Число дорівнює нулю");
-} else {
-  alert("Ви ввели некоректне значення");
-  console.log("Ви ввели некоректне значення");
+switch (number) {
+  case "1":
+    result = "зима";
+    break;
+  case "2":
+    result = "весна";
+    break;
+  case "3":
+    result = "літо";
+    break;
+  case "4":
+    result = "осінь";
+    break;
+  default:
+    result = "Некоректне значення";
 }
+alert(result);
+console.log(`Результат: ${result}`);
